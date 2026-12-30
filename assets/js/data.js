@@ -46,3 +46,13 @@ const cores = [
   ["9-6", "#DADADA"],
   ["9-7", "#EDEAE2"],
 ];
+
+// Referências para pigmentação em pintura lisa, na ordem de destaque.
+const destaques = [
+  ["Papel Picado", "B148", "#D8D3CA"],
+  ["Crômio", "B161", "#D1D0CA"],
+  ["Elefante", "D161", "#A2A29D"],
+  ["Algodão Egípcio", "F100", "#EAE3D5"],
+  ["Gelo", "RM012", "#E6EAE1"],
+  ["Broto de Feijão", "B165", "#D0CAC1"],
+];

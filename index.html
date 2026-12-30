@@ -130,8 +130,16 @@
           Escolha seu
           <i>tom.</i>
         </h2>
+        <div class="pigmentacao">
+          <div>
+            <h3>Pigmentação sob medida</h3>
+            <p>Traga a referência da cor que você imaginou. Preparamos a tinta no tom escolhido e conferimos a amostra com você.</p>
+          </div>
+          <a class="btn dark" href="https://wa.me/5566999448689?text=Ol%C3%A1%21%20Tenho%20uma%20refer%C3%AAncia%20de%20cor%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20pigmenta%C3%A7%C3%A3o.">Pedir outra cor pelo WhatsApp ↗</a>
+        </div>
         <div class="row">
-          <select id="line" aria-label="Linha">
+          <select id="line" aria-label="Filtrar cores">
+            <option value="top">Seleção da loja</option>
             <option value="3">Efeito rústico</option>
             <option value="2">Efeito brilhante</option>
             <option value="9">Pintura lisa</option>
@@ -139,11 +147,17 @@
           <input
             type="search"
             id="query"
-            placeholder="Buscar cor nas três linhas"
+            placeholder="Buscar por nome ou código"
             aria-label="Buscar cor"
           />
         </div>
-        <div id="palette"></div>
+        <h3 id="palette-title" aria-live="polite">As mais pedidas</h3>
+        <div id="palette" aria-labelledby="palette-title"></div>
+        <div id="pages" hidden>
+          <button id="previous" type="button">← Anterior</button>
+          <span id="page-number" aria-live="polite"></span>
+          <button id="next" type="button">Próxima →</button>
+        </div>
         <p class="note">
           Selecione uma amostra para testar no simulador. As cores na tela são
           aproximadas. Confira a amostra física na loja.
