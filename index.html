@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Decor Design Marcelândia | Tintas e revestimentos</title>
+    <meta
+      name="description"
+      content="Teste cores na foto da sua parede, conheça nossas tintas e revestimentos e solicite um orçamento em Marcelândia, MT."
+    />
+    <link rel="icon" href="assets/img/marca/icon.svg" />
+    <link rel="preload" as="image" href="assets/img/ambientes/3-13.webp" fetchpriority="high" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="theme-color" content="#234743" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Decor Design Marcelândia" />
+    <meta
+      property="og:title"
+      content="Decor Design Marcelândia | Tintas e revestimentos"
+    />
+    <meta
+      property="og:description"
+      content="Escolha sua cor, simule a pintura na sua parede e fale com a loja em Marcelândia, MT."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Decor Design Marcelândia",
+        "description": "Loja de tintas, massas e efeitos decorativos em Marcelândia, MT.",
+        "telephone": "+5566999448689",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Colonizador José Bianchini, 451",
+          "postalCode": "78535-000",
+          "addressLocality": "Marcelândia",
+          "addressRegion": "MT",
+          "addressCountry": "BR"
+        },
+        "sameAs": [
+          "https://www.instagram.com/decordesign.htl/"
+        ],
+        "hasMap": "https://maps.app.goo.gl/k4z7BJx9ULrD4XHS7"
+      }
+    </script>
+  </head>
+  <body>
+    <header id="inicio">
+      <a href="#inicio">
+        <img src="assets/img/marca/logo.svg" width="520" height="100" alt="Decor Design" />
+        <strong class="city">Marcelândia · MT</strong>
+      </a>
+      <nav id="nav">
+        <a href="#cores">Cores</a>
+        <a href="#simulador">Simulador</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#loja">Nossa loja</a>
+      </nav>
+      <a class="btn dark" href="https://wa.me/5566999448689">
+        <svg
+          width="19"
+          height="19"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+        >
+          <path d="M3 21l1-5a10 10 0 1 1 4 4z" />
+          <path d="M8 7q-2 5 7 10l2-2-3-2-1 1-3-3 1-1-2-3z" />
+        </svg>
+        WhatsApp
+      </a>
+      <button
+        id="menu"
+        aria-controls="nav"
+        aria-expanded="false"
+        aria-label="Menu"
+      >
+        ☰
+      </button>
+    </header>
+    <main>
+      <section id="hero">
+        <div class="copy">
+          <small>Marcelândia · MT</small>
+          <h1>
+            <span class="sr">
+              Decor Design Marcelândia. Tintas e revestimentos.
+            </span>
+            Seu espaço,
+            <br />
+            <i>sua cor.</i>
+          </h1>
+          <p>
+            Tintas, massas e efeitos decorativos da Ciacollor, Rizzieri Tintas e Decor Colors. Teste as cores na foto da sua parede.
+          </p>
+          <a class="btn" href="#simulador">
+            Simular na minha parede
+            <b>→</b>
+          </a>
+        </div>
+        <div class="scene">
+          <div class="base"></div>
+          <div id="model" role="group" tabindex="0" aria-label="Balde Decor Design. Use as setas esquerda e direita para girar.">
+            <img
+              id="fallback" fetchpriority="high"
+              src="assets/img/produtos/balde.webp"
+              width="1350"
+              height="1450"
+              alt="Balde Decor Design"
+            />
+          </div>
+          <span id="hint" hidden>↔ &nbsp; Arraste para girar</span>
+        </div>
+        <div class="pick">
+          <div id="dots"></div>
+          <div>
+            <strong id="tone">Esmeralda</strong>
+            <br />
+            Efeito rústico
+          </div>
+        </div>
+      </section>
+      <section id="cores">
+        <small>Referências de cores</small>
+        <h2>
+          Escolha seu
+          <i>tom.</i>
+        </h2>
+        <div class="row">
+          <select id="line" aria-label="Linha">
+            <option value="3">Efeito rústico</option>
+            <option value="2">Efeito brilhante</option>
+            <option value="9">Pintura lisa</option>
+          </select>
+          <input
+            type="search"
+            id="query"
+            placeholder="Buscar cor nas três linhas"
+            aria-label="Buscar cor"
+          />
+        </div>
+        <div id="palette"></div>
+        <p class="note">
+          Selecione uma amostra para testar no simulador. As cores na tela são
+          aproximadas. Confira a amostra física na loja.
+        </p>
+      </section>
+      <section id="simulador">
+        <small>Simulador de pintura</small>
+        <h2>
+          Veja na sua
+          <i>parede.</i>
+        </h2>
+        <div class="split">
+          <div>
+            <div class="frame">
+              <canvas id="photo" width="1200" height="750" aria-label="Área de pintura. Selecione uma superfície da foto."></canvas>
+              <div id="ring" hidden></div>
+            </div>
+            <div class="row">
+              <button id="compare">Ver original</button>
+              <button id="save">Baixar imagem ↓</button>
+              <button id="reset">Sala de exemplo</button>
+            </div>
+          </div>
+          <div class="panel">
+            <label class="btn dark">
+              + Adicionar minha foto
+              <input type="file" id="file" accept="image/*" />
+            </label>
+            <p class="note">
+              A foto fica neste dispositivo. Use JPG, PNG ou WebP.
+            </p>
+            <select id="color" aria-label="Cor da pintura"></select>
+            <div id="quick"></div>
+            <p id="help">
+              Toque na parede para selecionar uma área. Ajuste a tolerância para
+              incluir mais ou menos tons.
+            </p>
+            <div class="row" id="tools">
+              <button class="on">Selecionar</button>
+              <button>Pincel</button>
+              <button>Borracha</button>
+              <button id="undo">Desfazer</button>
+            </div>
+            <div class="size">
+              <label for="range" id="scale">Tolerância</label>
+              <input type="range" min="2" max="120" value="32" id="range" />
+              <output id="num"></output>
+              <span id="swatchSize" hidden></span>
+            </div>
+            <div id="finish">
+              <label>
+                Textura
+                <input
+                  type="range"
+                  min="0"
+                  max="150"
+                  value="78"
+                  id="strength"
+                />
+              </label>
+              <output id="amount">78%</output>
+            </div>
+            <p class="note">
+              Simulação ilustrativa. Confirme a cor e o acabamento disponíveis com a loja.
+            </p>
+            <a class="btn dark" id="quote">Consultar essa cor →</a>
+          </div>
+        </div>
+      </section>
+      <section id="produtos">
+        <small>Escolha um produto para consultar pelo WhatsApp</small>
+        <h2>
+          Produtos e
+          <i>acabamentos.</i>
+        </h2>
+        <div id="cards">
+          <article><img loading="lazy" alt="" src="assets/img/ambientes/3-17.webp"><h3>Ciacollor</h3>
+            <a href="https://wa.me/5566999448689?text=Ol%C3%A1%2C%20Decor%20Design%21%20Gostaria%20de%20um%20or%C3%A7amento%20de%20tintas%20da%20Ciacollor." aria-label="Consultar Tintas da Ciacollor no WhatsApp">Tintas <span>↗</span></a>
+            <a href="https://wa.me/5566999448689?text=Ol%C3%A1%2C%20Decor%20Design%21%20Gostaria%20de%20um%20or%C3%A7amento%20de%20efeitos%20decorativos%20da%20Ciacollor." aria-label="Consultar Efeitos decorativos da Ciacollor no WhatsApp">Efeitos decorativos <span>↗</span></a>
+            <a href="https://wa.me/5566999448689?text=Ol%C3%A1%2C%20Decor%20Design%21%20Gostaria%20de%20um%20or%C3%A7amento%20de%20massa%20corrida%20da%20Ciacollor." aria-label="Consultar Massa corrida da Ciacollor no WhatsApp">Massa corrida <span>↗</span></a>
+            <a href="https://wa.me/5566999448689?text=Ol%C3%A1%2C%20Decor%20Design%21%20Gostaria%20de%20um%20or%C3%A7amento%20de%20massa%20acr%C3%ADlica%20da%20Ciacollor." aria-label="Consultar Massa acrílica da Ciacollor no WhatsApp">Massa acrílica <span>↗</span></a>
+          </article>
+          <article><img loading="lazy" alt="" src="assets/img/ambientes/3-4.webp"><h3>Rizzieri Tintas</h3>
+            <a href="https://wa.me/5566999448689?text=Ol%C3%A1%2C%20Decor%20Design%21%20Gostaria%20de%20um%20or%C3%A7amento%20de%20massa%20acr%C3%ADlica%20da%20Rizzieri%20Tintas." aria-label="Consultar Massa acrílica da Rizzieri Tintas no WhatsApp">Massa acrílica <span>↗</span></a>
+            <a href="https://wa.me/5566999448689?text=Ol%C3%A1%2C%20Decor%20Design%21%20Gostaria%20de%20um%20or%C3%A7amento%20de%20massa%20corrida%20da%20Rizzieri%20Tintas." aria-label="Consultar Massa corrida da Rizzieri Tintas no WhatsApp">Massa corrida <span>↗</span></a>
+            <a href="https://wa.me/5566999448689?text=Ol%C3%A1%2C%20Decor%20Design%21%20Gostaria%20de%20um%20or%C3%A7amento%20de%20textura%20da%20Rizzieri%20Tintas." aria-label="Consultar Textura da Rizzieri Tintas no WhatsApp">Textura <span>↗</span></a>
+          </article>
+          <article><img loading="lazy" alt="" src="assets/img/ambientes/3-8.webp"><h3>Decor Colors</h3>
+            <a href="https://wa.me/5566999448689?text=Ol%C3%A1%2C%20Decor%20Design%21%20Gostaria%20de%20um%20or%C3%A7amento%20de%20tintas%20emborrachadas%20da%20Decor%20Colors." aria-label="Consultar Tintas emborrachadas da Decor Colors no WhatsApp">Tintas emborrachadas <span>↗</span></a>
+          </article>
+
+        </div>
+      </section>
+      <section id="loja">
+        <div>
+          <div role="img" id="gem" aria-label="Símbolo Decor Design">
+            <img src="assets/img/marca/icon.svg" alt="Decor Design" />
+          </div>
+          <small>Nossa loja</small>
+          <h2>
+            Decor Design
+            <br />
+            <i>Marcelândia</i>
+          </h2>
+          <p>
+            Av. Colonizador José Bianchini, 451
+            <br />
+            Marcelândia – MT
+          </p>
+          <div class="store-contact">
+            <a class="store-whatsapp" href="https://wa.me/5566999448689" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true"
+          width="19"
+          height="19"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+        >
+          <path d="M3 21l1-5a10 10 0 1 1 4 4z" />
+          <path d="M8 7q-2 5 7 10l2-2-3-2-1 1-3-3 1-1-2-3z" />
+        </svg>
+              <span>Falar pelo WhatsApp<strong>(66) 99944-8689</strong></span>
+            </a>
+            <a href="tel:+5566999448689">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+                <path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-3 1C10 20 4 14 3 6Q2 3 4 3Z"/>
+              </svg>
+              <span>Ligar para a loja<strong>(66) 99944-8689</strong></span>
+            </a>
+            <a
+              aria-label="Instagram da loja"
+              href="https://www.instagram.com/decordesign.htl/"
+            >
+              <svg
+                width="27"
+                height="27"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                style="vertical-align: middle"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r=".5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="map">
+          <div class="viewport">
+            <button id="unlock" aria-pressed="false">
+              Interagir com o mapa
+            </button>
+            <iframe
+              loading="lazy"
+              title="Mapa da Decor Design em Marcelândia"
+              data-src="https://www.google.com/maps?q=-11.0821925,-54.5232891&amp;z=18&amp;output=embed"
+            ></iframe>
+          </div>
+          <a class="btn" href="https://maps.app.goo.gl/k4z7BJx9ULrD4XHS7">
+            Abrir no Google Maps →
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      © Decor Design Marcelândia
+      <a class="developer-credit"
+        href="https://wa.me/5566996361752?text=Ol%C3%A1!%20Gostei%20do%20site%20da%20Decor%20Design%20Marcel%C3%A2ndia.%0AGostaria%20de%20mais%20detalhes!"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Desenvolvido por João Cordeiro — entrar em contato pelo WhatsApp">Desenvolvido por João Cordeiro</a>
+    </footer>
+    <script defer src="assets/js/data.js"></script>
+    <script defer src="assets/js/app.js"></script>
+    <script defer src="assets/js/simulador.js"></script>
+    <script defer src="assets/js/inicio.js"></script>
+  </body>
+</html>
